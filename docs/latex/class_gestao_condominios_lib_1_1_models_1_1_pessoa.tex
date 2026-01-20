@@ -1,0 +1,141 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models.\+Pessoa Class Reference}
+\hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{}\label{class_gestao_condominios_lib_1_1_models_1_1_pessoa}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+
+
+Classe base para qualquer pessoa do sistema. Guarda nome, email, telefone e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf}{Mostrar\+Dados()}.  
+
+
+Inheritance diagram for Gestao\+Condominios\+Lib.\+Models.\+Pessoa\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_gestao_condominios_lib_1_1_models_1_1_pessoa}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf}{Mostrar\+Dados}} ()
+\begin{DoxyCompactList}\small\item\em Método abstrato que cada tipo de pessoa deve implementar. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ac776586675ef9c1168b88928c01948a0}{Pessoa}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a5d9b6e691323566eb527123a2622729f}{Pessoa}} (string n, string e, string t, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar uma pessoa com dados específicos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a3a4d927b54d972eb2a0158b6233c4e48}{Nome}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Nome da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ada72061b12c2c259a97a400caf8e5370}{Email}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Email da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a528f685c0f6bbe1cc5ee9875a01cadf1}{Telefone}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Contacto telefónico da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_af945271fd086290af0b0d686261788a2}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual a pessoa pertence. Usado para associar a pessoa ao condomínio correto na camada de dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe base para qualquer pessoa do sistema. Guarda nome, email, telefone e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf}{Mostrar\+Dados()}. 
+
+\label{doc-constructors}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ac776586675ef9c1168b88928c01948a0}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}!Pessoa@{Pessoa}}
+\index{Pessoa@{Pessoa}!GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+\doxysubsubsection{\texorpdfstring{Pessoa()}{Pessoa()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ac776586675ef9c1168b88928c01948a0} 
+Gestao\+Condominios\+Lib.\+Models.\+Pessoa.\+Pessoa (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor por defeito com valores de exemplo. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a5d9b6e691323566eb527123a2622729f}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}!Pessoa@{Pessoa}}
+\index{Pessoa@{Pessoa}!GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+\doxysubsubsection{\texorpdfstring{Pessoa()}{Pessoa()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a5d9b6e691323566eb527123a2622729f} 
+Gestao\+Condominios\+Lib.\+Models.\+Pessoa.\+Pessoa (\begin{DoxyParamCaption}\item[{string}]{n}{, }\item[{string}]{e}{, }\item[{string}]{t}{, }\item[{string}]{cond\+Id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor que permite criar uma pessoa com dados específicos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Nome da pessoa.\\
+\hline
+{\em e} & Email da pessoa.\\
+\hline
+{\em t} & Telefone da pessoa.\\
+\hline
+{\em cond\+Id} & Identificador do condomínio ao qual a pessoa pertence.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}!MostrarDados@{MostrarDados}}
+\index{MostrarDados@{MostrarDados}!GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+\doxysubsubsection{\texorpdfstring{MostrarDados()}{MostrarDados()}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf} 
+bool Gestao\+Condominios\+Lib.\+Models.\+Pessoa.\+Mostrar\+Dados (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Método abstrato que cada tipo de pessoa deve implementar. 
+
+
+
+Implements \mbox{\hyperlink{interface_gestao_condominios_lib_1_1_models_1_1_i_pessoa_a5da12a0cea28ce60ecfdd81af6d76fdb}{Gestao\+Condominios\+Lib.\+Models.\+IPessoa}}.
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_af945271fd086290af0b0d686261788a2}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}!CondId@{CondId}}
+\index{CondId@{CondId}!GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+\doxysubsubsection{\texorpdfstring{CondId}{CondId}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pessoa_af945271fd086290af0b0d686261788a2} 
+string Gestao\+Condominios\+Lib.\+Models.\+Pessoa.\+Cond\+Id\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Identificador do condomínio ao qual a pessoa pertence. Usado para associar a pessoa ao condomínio correto na camada de dados. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ada72061b12c2c259a97a400caf8e5370}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}!Email@{Email}}
+\index{Email@{Email}!GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+\doxysubsubsection{\texorpdfstring{Email}{Email}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ada72061b12c2c259a97a400caf8e5370} 
+string Gestao\+Condominios\+Lib.\+Models.\+Pessoa.\+Email\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Email da pessoa. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a3a4d927b54d972eb2a0158b6233c4e48}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}!Nome@{Nome}}
+\index{Nome@{Nome}!GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+\doxysubsubsection{\texorpdfstring{Nome}{Nome}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a3a4d927b54d972eb2a0158b6233c4e48} 
+string Gestao\+Condominios\+Lib.\+Models.\+Pessoa.\+Nome\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Nome da pessoa. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a528f685c0f6bbe1cc5ee9875a01cadf1}\index{GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}!Telefone@{Telefone}}
+\index{Telefone@{Telefone}!GestaoCondominiosLib.Models.Pessoa@{GestaoCondominiosLib.Models.Pessoa}}
+\doxysubsubsection{\texorpdfstring{Telefone}{Telefone}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a528f685c0f6bbe1cc5ee9875a01cadf1} 
+string Gestao\+Condominios\+Lib.\+Models.\+Pessoa.\+Telefone\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Contacto telefónico da pessoa. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Gestao\+Condominios/\+Models/\mbox{\hyperlink{_pessoa_8cs}{Pessoa.\+cs}}\end{DoxyCompactItemize}

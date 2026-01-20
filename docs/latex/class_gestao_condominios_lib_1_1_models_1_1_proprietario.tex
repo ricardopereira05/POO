@@ -1,0 +1,139 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models.\+Proprietario Class Reference}
+\hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario}{}\label{class_gestao_condominios_lib_1_1_models_1_1_proprietario}\index{GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}}
+
+
+Representa um proprietário no sistema. Herda os dados básicos da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa} e acrescenta a fração que lhe pertence, bem como o identificador do condomínio ao qual está associado.  
+
+
+Inheritance diagram for Gestao\+Condominios\+Lib.\+Models.\+Proprietario\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_gestao_condominios_lib_1_1_models_1_1_proprietario}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a6fc4843e866bb7b96c1438361467b2bd}{Proprietario}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a4f46a40757e09d48012443473db65ea0}{Proprietario}} (string n, string e, string t, string fracao, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar um proprietário com dados completos. \end{DoxyCompactList}\item 
+override bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a939fd17a51459b3ba8510308ec2ac781}{Mostrar\+Dados}} ()
+\begin{DoxyCompactList}\small\item\em Implementação simples do método abstrato da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Gestao\+Condominios\+Lib.\+Models.\+Pessoa}}}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf}{Mostrar\+Dados}} ()
+\begin{DoxyCompactList}\small\item\em Método abstrato que cada tipo de pessoa deve implementar. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ac776586675ef9c1168b88928c01948a0}{Pessoa}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a5d9b6e691323566eb527123a2622729f}{Pessoa}} (string n, string e, string t, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar uma pessoa com dados específicos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a153315275f1660df5a4b0733abe55da9}{Fracao}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Fração pertencente ao proprietário. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_proprietario_ad0d3e3b5488b346dead2615469a6679b}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual o proprietário pertence. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Properties inherited from \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Gestao\+Condominios\+Lib.\+Models.\+Pessoa}}}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a3a4d927b54d972eb2a0158b6233c4e48}{Nome}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Nome da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ada72061b12c2c259a97a400caf8e5370}{Email}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Email da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a528f685c0f6bbe1cc5ee9875a01cadf1}{Telefone}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Contacto telefónico da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_af945271fd086290af0b0d686261788a2}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual a pessoa pertence. Usado para associar a pessoa ao condomínio correto na camada de dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Representa um proprietário no sistema. Herda os dados básicos da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa} e acrescenta a fração que lhe pertence, bem como o identificador do condomínio ao qual está associado. 
+
+\label{doc-constructors}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a6fc4843e866bb7b96c1438361467b2bd}\index{GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}!Proprietario@{Proprietario}}
+\index{Proprietario@{Proprietario}!GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}}
+\doxysubsubsection{\texorpdfstring{Proprietario()}{Proprietario()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a6fc4843e866bb7b96c1438361467b2bd} 
+Gestao\+Condominios\+Lib.\+Models.\+Proprietario.\+Proprietario (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor por defeito com valores de exemplo. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a4f46a40757e09d48012443473db65ea0}\index{GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}!Proprietario@{Proprietario}}
+\index{Proprietario@{Proprietario}!GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}}
+\doxysubsubsection{\texorpdfstring{Proprietario()}{Proprietario()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a4f46a40757e09d48012443473db65ea0} 
+Gestao\+Condominios\+Lib.\+Models.\+Proprietario.\+Proprietario (\begin{DoxyParamCaption}\item[{string}]{n}{, }\item[{string}]{e}{, }\item[{string}]{t}{, }\item[{string}]{fracao}{, }\item[{string}]{cond\+Id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor que permite criar um proprietário com dados completos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Nome do proprietário.\\
+\hline
+{\em e} & Email do proprietário.\\
+\hline
+{\em t} & Telefone do proprietário.\\
+\hline
+{\em fracao} & Fração pertencente ao proprietário.\\
+\hline
+{\em cond\+Id} & Identificador do condomínio ao qual pertence.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a939fd17a51459b3ba8510308ec2ac781}\index{GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}!MostrarDados@{MostrarDados}}
+\index{MostrarDados@{MostrarDados}!GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}}
+\doxysubsubsection{\texorpdfstring{MostrarDados()}{MostrarDados()}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a939fd17a51459b3ba8510308ec2ac781} 
+override bool Gestao\+Condominios\+Lib.\+Models.\+Proprietario.\+Mostrar\+Dados (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implementação simples do método abstrato da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa}. 
+
+
+
+Implements \mbox{\hyperlink{interface_gestao_condominios_lib_1_1_models_1_1_i_pessoa_a5da12a0cea28ce60ecfdd81af6d76fdb}{Gestao\+Condominios\+Lib.\+Models.\+IPessoa}}.
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_ad0d3e3b5488b346dead2615469a6679b}\index{GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}!CondId@{CondId}}
+\index{CondId@{CondId}!GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}}
+\doxysubsubsection{\texorpdfstring{CondId}{CondId}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_proprietario_ad0d3e3b5488b346dead2615469a6679b} 
+string Gestao\+Condominios\+Lib.\+Models.\+Proprietario.\+Cond\+Id\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Identificador do condomínio ao qual o proprietário pertence. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a153315275f1660df5a4b0733abe55da9}\index{GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}!Fracao@{Fracao}}
+\index{Fracao@{Fracao}!GestaoCondominiosLib.Models.Proprietario@{GestaoCondominiosLib.Models.Proprietario}}
+\doxysubsubsection{\texorpdfstring{Fracao}{Fracao}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_proprietario_a153315275f1660df5a4b0733abe55da9} 
+string Gestao\+Condominios\+Lib.\+Models.\+Proprietario.\+Fracao\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Fração pertencente ao proprietário. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Gestao\+Condominios/\+Models/\mbox{\hyperlink{_proprietario_8cs}{Proprietario.\+cs}}\end{DoxyCompactItemize}

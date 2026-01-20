@@ -1,0 +1,117 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models.\+Quota Class Reference}
+\hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota}{}\label{class_gestao_condominios_lib_1_1_models_1_1_quota}\index{GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}}
+
+
+Representa a quota mensal de uma fração. Guarda o valor mensal, a fração associada e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_quota_aac0d4199753c642a18771c10768649f4}{Mostrar\+Informacao\+Quota()}.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_quota_aac0d4199753c642a18771c10768649f4}{Mostrar\+Informacao\+Quota}} ()
+\begin{DoxyCompactList}\small\item\em Método abstrato que cada tipo de quota deve implementar. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_quota_af49f6320e61706f17edc862523a3a211}{Quota}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_quota_ac5f18596cb650eb3b9adf8c333756dc5}{Quota}} (string f, double vM, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar uma quota com dados específicos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_quota_a4b4f503330da7911b3cedc5002daa375}{Fracao}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Fração associada à quota. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_quota_a06d8e00339cbd962e4ac9350de9f3387}{Valor\+Mensal}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Valor mensal da quota. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_quota_ade13de87b81de1cf8a3b339fbe162486}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual esta quota pertence. Usado para associar a quota ao condomínio correto na camada de dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Representa a quota mensal de uma fração. Guarda o valor mensal, a fração associada e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_quota_aac0d4199753c642a18771c10768649f4}{Mostrar\+Informacao\+Quota()}. 
+
+\label{doc-constructors}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_af49f6320e61706f17edc862523a3a211}\index{GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}!Quota@{Quota}}
+\index{Quota@{Quota}!GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}}
+\doxysubsubsection{\texorpdfstring{Quota()}{Quota()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_quota_af49f6320e61706f17edc862523a3a211} 
+Gestao\+Condominios\+Lib.\+Models.\+Quota.\+Quota (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor por defeito com valores de exemplo. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_ac5f18596cb650eb3b9adf8c333756dc5}\index{GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}!Quota@{Quota}}
+\index{Quota@{Quota}!GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}}
+\doxysubsubsection{\texorpdfstring{Quota()}{Quota()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_quota_ac5f18596cb650eb3b9adf8c333756dc5} 
+Gestao\+Condominios\+Lib.\+Models.\+Quota.\+Quota (\begin{DoxyParamCaption}\item[{string}]{f}{, }\item[{double}]{vM}{, }\item[{string}]{cond\+Id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor que permite criar uma quota com dados específicos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em f} & Fração associada.\\
+\hline
+{\em vM} & Valor mensal.\\
+\hline
+{\em cond\+Id} & Identificador do condomínio ao qual a quota pertence.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_aac0d4199753c642a18771c10768649f4}\index{GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}!MostrarInformacaoQuota@{MostrarInformacaoQuota}}
+\index{MostrarInformacaoQuota@{MostrarInformacaoQuota}!GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}}
+\doxysubsubsection{\texorpdfstring{MostrarInformacaoQuota()}{MostrarInformacaoQuota()}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_quota_aac0d4199753c642a18771c10768649f4} 
+bool Gestao\+Condominios\+Lib.\+Models.\+Quota.\+Mostrar\+Informacao\+Quota (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Método abstrato que cada tipo de quota deve implementar. 
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_ade13de87b81de1cf8a3b339fbe162486}\index{GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}!CondId@{CondId}}
+\index{CondId@{CondId}!GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}}
+\doxysubsubsection{\texorpdfstring{CondId}{CondId}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_quota_ade13de87b81de1cf8a3b339fbe162486} 
+string Gestao\+Condominios\+Lib.\+Models.\+Quota.\+Cond\+Id\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Identificador do condomínio ao qual esta quota pertence. Usado para associar a quota ao condomínio correto na camada de dados. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_a4b4f503330da7911b3cedc5002daa375}\index{GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}!Fracao@{Fracao}}
+\index{Fracao@{Fracao}!GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}}
+\doxysubsubsection{\texorpdfstring{Fracao}{Fracao}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_quota_a4b4f503330da7911b3cedc5002daa375} 
+string Gestao\+Condominios\+Lib.\+Models.\+Quota.\+Fracao\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Fração associada à quota. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_quota_a06d8e00339cbd962e4ac9350de9f3387}\index{GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}!ValorMensal@{ValorMensal}}
+\index{ValorMensal@{ValorMensal}!GestaoCondominiosLib.Models.Quota@{GestaoCondominiosLib.Models.Quota}}
+\doxysubsubsection{\texorpdfstring{ValorMensal}{ValorMensal}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_quota_a06d8e00339cbd962e4ac9350de9f3387} 
+double Gestao\+Condominios\+Lib.\+Models.\+Quota.\+Valor\+Mensal\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Valor mensal da quota. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Gestao\+Condominios/\+Models/\mbox{\hyperlink{_quota_8cs}{Quota.\+cs}}\end{DoxyCompactItemize}

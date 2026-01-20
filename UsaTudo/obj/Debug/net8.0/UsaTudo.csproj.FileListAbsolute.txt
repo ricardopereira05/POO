@@ -1,0 +1,4 @@
+C:\temp\poo\Gestão de Condominios - TP\UsaTudo\obj\Debug\net8.0\UsaTudo.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\poo\Gestão de Condominios - TP\UsaTudo\obj\Debug\net8.0\UsaTudo.AssemblyInfoInputs.cache
+C:\temp\poo\Gestão de Condominios - TP\UsaTudo\obj\Debug\net8.0\UsaTudo.AssemblyInfo.cs
+C:\temp\poo\Gestão de Condominios - TP\UsaTudo\obj\Debug\net8.0\UsaTudo.csproj.CoreCompileInputs.cache

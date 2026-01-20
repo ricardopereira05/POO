@@ -1,0 +1,145 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models.\+Pagamento Class Reference}
+\hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento}{}\label{class_gestao_condominios_lib_1_1_models_1_1_pagamento}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+
+
+Classe base para qualquer pagamento feito no condomínio. Guarda a fração, o valor pago, a data, o método utilizado e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a6252d1f4c69b68f40ec6dc7ffb5a1341}{Pagamento\+Valido()}.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a6252d1f4c69b68f40ec6dc7ffb5a1341}{Pagamento\+Valido}} ()
+\begin{DoxyCompactList}\small\item\em Método abstrato que cada tipo de pagamento deve implementar. Serve para validar se o pagamento é válido. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a35d968363bad234a9876615ea9e3d1ba}{Pagamento}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a2148b510e96a9f92fc15167617677f7c}{Pagamento}} (string f, double vP, Date\+Time dP, string mP, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar um pagamento com dados específicos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_ad6d85d97c426c84d996f00ab575ce806}{Fracao}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Fração associada ao pagamento. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a1f7ef097f0c875cdf4722131e9d8c684}{Valor\+Pago}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Valor pago. \end{DoxyCompactList}\item 
+Date\+Time \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a31f60af15ff5c4309603383a43652314}{Data\+Pagamento}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Data em que o pagamento foi efetuado. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a04e9daa55e0494a69d83d3c91cf387cf}{Metodo\+Pagamento}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Método utilizado no pagamento. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a2bc8144e8ccb09ea7b86a1013651d55d}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual este pagamento pertence. Usado para associar o pagamento ao condomínio correto na camada de dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe base para qualquer pagamento feito no condomínio. Guarda a fração, o valor pago, a data, o método utilizado e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a6252d1f4c69b68f40ec6dc7ffb5a1341}{Pagamento\+Valido()}. 
+
+\label{doc-constructors}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a35d968363bad234a9876615ea9e3d1ba}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!Pagamento@{Pagamento}}
+\index{Pagamento@{Pagamento}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{Pagamento()}{Pagamento()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a35d968363bad234a9876615ea9e3d1ba} 
+Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Pagamento (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor por defeito com valores de exemplo. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a2148b510e96a9f92fc15167617677f7c}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!Pagamento@{Pagamento}}
+\index{Pagamento@{Pagamento}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{Pagamento()}{Pagamento()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a2148b510e96a9f92fc15167617677f7c} 
+Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Pagamento (\begin{DoxyParamCaption}\item[{string}]{f}{, }\item[{double}]{vP}{, }\item[{Date\+Time}]{dP}{, }\item[{string}]{mP}{, }\item[{string}]{cond\+Id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor que permite criar um pagamento com dados específicos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em f} & Fração associada.\\
+\hline
+{\em vP} & Valor pago.\\
+\hline
+{\em dP} & Data do pagamento.\\
+\hline
+{\em mP} & Método utilizado.\\
+\hline
+{\em cond\+Id} & Identificador do condomínio ao qual o pagamento pertence.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a6252d1f4c69b68f40ec6dc7ffb5a1341}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!PagamentoValido@{PagamentoValido}}
+\index{PagamentoValido@{PagamentoValido}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{PagamentoValido()}{PagamentoValido()}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a6252d1f4c69b68f40ec6dc7ffb5a1341} 
+bool Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Pagamento\+Valido (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Método abstrato que cada tipo de pagamento deve implementar. Serve para validar se o pagamento é válido. 
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a2bc8144e8ccb09ea7b86a1013651d55d}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!CondId@{CondId}}
+\index{CondId@{CondId}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{CondId}{CondId}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a2bc8144e8ccb09ea7b86a1013651d55d} 
+string Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Cond\+Id\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Identificador do condomínio ao qual este pagamento pertence. Usado para associar o pagamento ao condomínio correto na camada de dados. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a31f60af15ff5c4309603383a43652314}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!DataPagamento@{DataPagamento}}
+\index{DataPagamento@{DataPagamento}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{DataPagamento}{DataPagamento}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a31f60af15ff5c4309603383a43652314} 
+Date\+Time Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Data\+Pagamento\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Data em que o pagamento foi efetuado. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_ad6d85d97c426c84d996f00ab575ce806}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!Fracao@{Fracao}}
+\index{Fracao@{Fracao}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{Fracao}{Fracao}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_ad6d85d97c426c84d996f00ab575ce806} 
+string Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Fracao\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Fração associada ao pagamento. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a04e9daa55e0494a69d83d3c91cf387cf}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!MetodoPagamento@{MetodoPagamento}}
+\index{MetodoPagamento@{MetodoPagamento}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{MetodoPagamento}{MetodoPagamento}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a04e9daa55e0494a69d83d3c91cf387cf} 
+string Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Metodo\+Pagamento\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Método utilizado no pagamento. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a1f7ef097f0c875cdf4722131e9d8c684}\index{GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}!ValorPago@{ValorPago}}
+\index{ValorPago@{ValorPago}!GestaoCondominiosLib.Models.Pagamento@{GestaoCondominiosLib.Models.Pagamento}}
+\doxysubsubsection{\texorpdfstring{ValorPago}{ValorPago}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a1f7ef097f0c875cdf4722131e9d8c684} 
+double Gestao\+Condominios\+Lib.\+Models.\+Pagamento.\+Valor\+Pago\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Valor pago. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Gestao\+Condominios/\+Models/\mbox{\hyperlink{_pagamento_8cs}{Pagamento.\+cs}}\end{DoxyCompactItemize}

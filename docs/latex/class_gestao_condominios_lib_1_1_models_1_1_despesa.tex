@@ -1,0 +1,137 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models.\+Despesa Class Reference}
+\hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa}{}\label{class_gestao_condominios_lib_1_1_models_1_1_despesa}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+
+
+Classe base para qualquer tipo de despesa do condomínio. Guarda a descrição, o valor, a data e o identificador do condomínio. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_despesa_abcd0a271e6742077cd578ba0de88ed6b}{Mostrar\+Informacao\+Despesa()}.  
+
+
+Inheritance diagram for Gestao\+Condominios\+Lib.\+Models.\+Despesa\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_gestao_condominios_lib_1_1_models_1_1_despesa}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_abcd0a271e6742077cd578ba0de88ed6b}{Mostrar\+Informacao\+Despesa}} ()
+\begin{DoxyCompactList}\small\item\em Método abstrato que cada despesa concreta vai implementar. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_acf9494d76e6fb77b25f4355017a70a3d}{Despesa}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_a1f3e53a079e0039ed0be79b35cc2235b}{Despesa}} (string d, double v, Date\+Time dD, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar uma despesa com dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_a2bf822b998eb20a519c742796eb3459b}{Descricao}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Descrição da despesa. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_af0893826abddd9c26898535d9111df01}{Valor}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Valor monetário da despesa. \end{DoxyCompactList}\item 
+Date\+Time \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_aa8e8ee6052fd2168f5dceefbe3b6ae75}{Data\+Despesa}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Data em que a despesa ocorreu. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_a78a8d9c2372c5c322bdaeb77ae64b3ca}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual esta despesa pertence. Usado para associar a despesa ao condomínio correto na camada de dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe base para qualquer tipo de despesa do condomínio. Guarda a descrição, o valor, a data e o identificador do condomínio. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_despesa_abcd0a271e6742077cd578ba0de88ed6b}{Mostrar\+Informacao\+Despesa()}. 
+
+\label{doc-constructors}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_acf9494d76e6fb77b25f4355017a70a3d}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}!Despesa@{Despesa}}
+\index{Despesa@{Despesa}!GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+\doxysubsubsection{\texorpdfstring{Despesa()}{Despesa()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_despesa_acf9494d76e6fb77b25f4355017a70a3d} 
+Gestao\+Condominios\+Lib.\+Models.\+Despesa.\+Despesa (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor por defeito com valores de exemplo. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_a1f3e53a079e0039ed0be79b35cc2235b}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}!Despesa@{Despesa}}
+\index{Despesa@{Despesa}!GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+\doxysubsubsection{\texorpdfstring{Despesa()}{Despesa()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_despesa_a1f3e53a079e0039ed0be79b35cc2235b} 
+Gestao\+Condominios\+Lib.\+Models.\+Despesa.\+Despesa (\begin{DoxyParamCaption}\item[{string}]{d}{, }\item[{double}]{v}{, }\item[{Date\+Time}]{dD}{, }\item[{string}]{cond\+Id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor que permite criar uma despesa com dados. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em d} & Descrição da despesa.\\
+\hline
+{\em v} & Valor da despesa.\\
+\hline
+{\em dD} & Data da despesa.\\
+\hline
+{\em cond\+Id} & Identificador do condomínio.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_abcd0a271e6742077cd578ba0de88ed6b}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}!MostrarInformacaoDespesa@{MostrarInformacaoDespesa}}
+\index{MostrarInformacaoDespesa@{MostrarInformacaoDespesa}!GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+\doxysubsubsection{\texorpdfstring{MostrarInformacaoDespesa()}{MostrarInformacaoDespesa()}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_despesa_abcd0a271e6742077cd578ba0de88ed6b} 
+bool Gestao\+Condominios\+Lib.\+Models.\+Despesa.\+Mostrar\+Informacao\+Despesa (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Método abstrato que cada despesa concreta vai implementar. 
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_a78a8d9c2372c5c322bdaeb77ae64b3ca}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}!CondId@{CondId}}
+\index{CondId@{CondId}!GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+\doxysubsubsection{\texorpdfstring{CondId}{CondId}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_despesa_a78a8d9c2372c5c322bdaeb77ae64b3ca} 
+string Gestao\+Condominios\+Lib.\+Models.\+Despesa.\+Cond\+Id\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Identificador do condomínio ao qual esta despesa pertence. Usado para associar a despesa ao condomínio correto na camada de dados. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_aa8e8ee6052fd2168f5dceefbe3b6ae75}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}!DataDespesa@{DataDespesa}}
+\index{DataDespesa@{DataDespesa}!GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+\doxysubsubsection{\texorpdfstring{DataDespesa}{DataDespesa}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_despesa_aa8e8ee6052fd2168f5dceefbe3b6ae75} 
+Date\+Time Gestao\+Condominios\+Lib.\+Models.\+Despesa.\+Data\+Despesa\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Data em que a despesa ocorreu. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_a2bf822b998eb20a519c742796eb3459b}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}!Descricao@{Descricao}}
+\index{Descricao@{Descricao}!GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+\doxysubsubsection{\texorpdfstring{Descricao}{Descricao}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_despesa_a2bf822b998eb20a519c742796eb3459b} 
+string Gestao\+Condominios\+Lib.\+Models.\+Despesa.\+Descricao\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Descrição da despesa. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_despesa_af0893826abddd9c26898535d9111df01}\index{GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}!Valor@{Valor}}
+\index{Valor@{Valor}!GestaoCondominiosLib.Models.Despesa@{GestaoCondominiosLib.Models.Despesa}}
+\doxysubsubsection{\texorpdfstring{Valor}{Valor}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_despesa_af0893826abddd9c26898535d9111df01} 
+double Gestao\+Condominios\+Lib.\+Models.\+Despesa.\+Valor\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Valor monetário da despesa. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Gestao\+Condominios/\+Models/\mbox{\hyperlink{_despesa_8cs}{Despesa.\+cs}}\end{DoxyCompactItemize}

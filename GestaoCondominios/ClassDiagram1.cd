@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GestaoCondominiosLib.BO.CondominioBD" Collapsed="true">
+    <Position X="0.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>BO\CondominioBD.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.BO.CondominioLeve" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>BO\CondominioLeve.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.BO.PessoaBD" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgiAAAAAAAAAgAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>BO\PessoaBD.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.BO.PessoaLeve" Collapsed="true">
+    <Position X="0.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgCAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>BO\PessoaLeve.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.BRL.Rules" Collapsed="true">
+    <Position X="0.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>BRL\Rules.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Exceptions.DuplicadoException" Collapsed="true">
+    <Position X="0.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\Exceptions.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Condominio" Collapsed="true">
+    <Position X="2.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQACAAAAAgAAAAIAAAAAAACAAAAAgAAAAAAAAAEAAgA=</HashCode>
+      <FileName>Models\Condominio.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Despesa" Collapsed="true">
+    <Position X="8.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAIAgABCAIAAQAQAAAEAAAABAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Despesa.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.DespesaAgua" Collapsed="true">
+    <Position X="8.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\DespesaAgua.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Documento" Collapsed="true">
+    <Position X="6.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAABAAAAgAAAAIAAAAgAAAAIAAAAAAAAIAAAAEAAAQ=</HashCode>
+      <FileName>Models\Documento.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.DocumentoPDF" Collapsed="true">
+    <Position X="6.25" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Models\DocumentoPDF.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Inquilino" Collapsed="true">
+    <Position X="8.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAgAAAIIAAACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Inquilino.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Pagamento" Collapsed="true">
+    <Position X="2.75" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAhAAAAIAAAAAAABAEDAAQBAAAAAAAABAAAA=</HashCode>
+      <FileName>Models\Pagamento.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Pessoa" Collapsed="true">
+    <Position X="7.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAgiAAAIIgAACAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Models\Pessoa.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Proprietario" Collapsed="true">
+    <Position X="6.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAgAAAAIAAACAAABAAAAAQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Proprietario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Quota" Collapsed="true">
+    <Position X="2.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAABAAAgAAAAIAAAAAAABAAAAAQAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Models\Quota.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GestaoCondominiosLib.Models.Reuniao" Collapsed="true">
+    <Position X="2.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAgIEAAICBAAAABAAAAAAAAAAAAAAAAAAAAg=</HashCode>
+      <FileName>Models\Reuniao.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="GestaoCondominiosLib.Models.IPessoa" Collapsed="true">
+    <Position X="7.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\IPessoa.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

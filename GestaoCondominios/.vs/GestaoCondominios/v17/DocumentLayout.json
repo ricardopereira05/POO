@@ -1,0 +1,386 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\exceptions\\exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:exceptions\\exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C75B1F2-FD48-4CD8-8D99-D7CDA0EE94FB}|..\\UsaTudo\\UsaTudo.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\usatudo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAF0F68F-6650-42F3-8ABC-58B6890F40C9}|..\\Testes\\Testes.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\testes\\pessoatestes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\reuniao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\reuniao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\quota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\quota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\proprietario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\proprietario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\ipessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\ipessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\inquilino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\inquilino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\documentopdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\documentopdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\documento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\documento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\despesaagua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\despesaagua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\models\\condominio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:models\\condominio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\dl\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:dl\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\brl\\rules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:brl\\rules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\bo\\pessoaleve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:bo\\pessoaleve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\bo\\pessoabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:bo\\pessoabd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\bo\\condominioleve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:bo\\condominioleve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\bo\\condominiobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:bo\\condominiobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAF0F68F-6650-42F3-8ABC-58B6890F40C9}|..\\Testes\\Testes.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\testes\\condominiotestes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|c:\\temp\\poo\\gest\u00E3o de condominios - tp\\gestaocondominios\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{35CFA393-4744-42FD-85DF-1F067B7672F8}|GestaoCondominiosLib.csproj|solutionrelative:classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Inquilino.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Inquilino.cs",
+              "RelativeDocumentMoniker": "Models\\Inquilino.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Inquilino.cs",
+              "RelativeToolTip": "Models\\Inquilino.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:33:02.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPessoa.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\IPessoa.cs",
+              "RelativeDocumentMoniker": "Models\\IPessoa.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\IPessoa.cs",
+              "RelativeToolTip": "Models\\IPessoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:44:30.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pagamento.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Pagamento.cs",
+              "RelativeDocumentMoniker": "Models\\Pagamento.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Pagamento.cs",
+              "RelativeToolTip": "Models\\Pagamento.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:44:43.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Pessoa.cs",
+              "RelativeDocumentMoniker": "Models\\Pessoa.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Pessoa.cs",
+              "RelativeToolTip": "Models\\Pessoa.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwIQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:46:09.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Proprietario.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Proprietario.cs",
+              "RelativeDocumentMoniker": "Models\\Proprietario.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Proprietario.cs",
+              "RelativeToolTip": "Models\\Proprietario.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:46:24.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Quota.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Quota.cs",
+              "RelativeDocumentMoniker": "Models\\Quota.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Quota.cs",
+              "RelativeToolTip": "Models\\Quota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:46:39.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reuniao.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Reuniao.cs",
+              "RelativeDocumentMoniker": "Models\\Reuniao.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Reuniao.cs",
+              "RelativeToolTip": "Models\\Reuniao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:46:59.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PessoaTestes.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\Testes\\PessoaTestes.cs",
+              "RelativeDocumentMoniker": "..\\Testes\\PessoaTestes.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\Testes\\PessoaTestes.cs",
+              "RelativeToolTip": "..\\Testes\\PessoaTestes.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwC0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:30:35.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\UsaTudo\\Program.cs",
+              "RelativeDocumentMoniker": "..\\UsaTudo\\Program.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\UsaTudo\\Program.cs",
+              "RelativeToolTip": "..\\UsaTudo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:15:53.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Exceptions.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Exceptions\\Exceptions.cs",
+              "RelativeDocumentMoniker": "Exceptions\\Exceptions.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Exceptions\\Exceptions.cs",
+              "RelativeToolTip": "Exceptions\\Exceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:24:23.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DocumentoPDF.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\DocumentoPDF.cs",
+              "RelativeDocumentMoniker": "Models\\DocumentoPDF.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\DocumentoPDF.cs",
+              "RelativeToolTip": "Models\\DocumentoPDF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:56:33.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Documento.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Documento.cs",
+              "RelativeDocumentMoniker": "Models\\Documento.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Documento.cs",
+              "RelativeToolTip": "Models\\Documento.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:32:46.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DespesaAgua.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\DespesaAgua.cs",
+              "RelativeDocumentMoniker": "Models\\DespesaAgua.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\DespesaAgua.cs",
+              "RelativeToolTip": "Models\\DespesaAgua.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:50:28.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Despesa.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Despesa.cs",
+              "RelativeDocumentMoniker": "Models\\Despesa.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Despesa.cs",
+              "RelativeToolTip": "Models\\Despesa.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAkwHwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:32:28.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Condominio.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Condominio.cs",
+              "RelativeDocumentMoniker": "Models\\Condominio.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\Models\\Condominio.cs",
+              "RelativeToolTip": "Models\\Condominio.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:32:12.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dados.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\DL\\Dados.cs",
+              "RelativeDocumentMoniker": "DL\\Dados.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\DL\\Dados.cs",
+              "RelativeToolTip": "DL\\Dados.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwFAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:22:33.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Rules.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BRL\\Rules.cs",
+              "RelativeDocumentMoniker": "BRL\\Rules.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BRL\\Rules.cs",
+              "RelativeToolTip": "BRL\\Rules.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:21:50.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PessoaLeve.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\PessoaLeve.cs",
+              "RelativeDocumentMoniker": "BO\\PessoaLeve.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\PessoaLeve.cs",
+              "RelativeToolTip": "BO\\PessoaLeve.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:19:22.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PessoaBD.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\PessoaBD.cs",
+              "RelativeDocumentMoniker": "BO\\PessoaBD.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\PessoaBD.cs",
+              "RelativeToolTip": "BO\\PessoaBD.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:18:59.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CondominioLeve.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\CondominioLeve.cs",
+              "RelativeDocumentMoniker": "BO\\CondominioLeve.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\CondominioLeve.cs",
+              "RelativeToolTip": "BO\\CondominioLeve.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:18:33.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CondominioBD.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\CondominioBD.cs",
+              "RelativeDocumentMoniker": "BO\\CondominioBD.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\BO\\CondominioBD.cs",
+              "RelativeToolTip": "BO\\CondominioBD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:17:39.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CondominioTestes.cs",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\Testes\\CondominioTestes.cs",
+              "RelativeDocumentMoniker": "..\\Testes\\CondominioTestes.cs",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\Testes\\CondominioTestes.cs",
+              "RelativeToolTip": "..\\Testes\\CondominioTestes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T23:25:45.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "ClassDiagram1.cd",
+              "ToolTip": "C:\\temp\\poo\\Gest\u00E3o de Condominios - TP\\GestaoCondominios\\ClassDiagram1.cd",
+              "RelativeToolTip": "ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-12-29T12:08:10.688Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

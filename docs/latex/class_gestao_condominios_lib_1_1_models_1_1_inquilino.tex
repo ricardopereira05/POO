@@ -1,0 +1,139 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models.\+Inquilino Class Reference}
+\hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino}{}\label{class_gestao_condominios_lib_1_1_models_1_1_inquilino}\index{GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}}
+
+
+Representa um inquilino no sistema. Herda os dados básicos da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa} e acrescenta o nome do proprietário e o identificador do condomínio ao qual pertence.  
+
+
+Inheritance diagram for Gestao\+Condominios\+Lib.\+Models.\+Inquilino\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_gestao_condominios_lib_1_1_models_1_1_inquilino}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a6411b87c1ec282b62b10447c9432a48d}{Inquilino}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_inquilino_aa77a1377fb8c3ef37531b9965b942a46}{Inquilino}} (string n, string e, string t, string nP, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar um inquilino com dados completos. \end{DoxyCompactList}\item 
+override bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a924893b961e3368e78fe70b55eb5f1b5}{Mostrar\+Dados}} ()
+\begin{DoxyCompactList}\small\item\em Implementação simples do método abstrato da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Gestao\+Condominios\+Lib.\+Models.\+Pessoa}}}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf}{Mostrar\+Dados}} ()
+\begin{DoxyCompactList}\small\item\em Método abstrato que cada tipo de pessoa deve implementar. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ac776586675ef9c1168b88928c01948a0}{Pessoa}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a5d9b6e691323566eb527123a2622729f}{Pessoa}} (string n, string e, string t, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar uma pessoa com dados específicos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_inquilino_aa8ac092323de310c3a1cb846bf782e05}{Nome\+Proprietario}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Nome do proprietário associado ao inquilino. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a96e47f9e82e2628afb350aa2b6725641}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual o inquilino pertence. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Properties inherited from \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Gestao\+Condominios\+Lib.\+Models.\+Pessoa}}}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a3a4d927b54d972eb2a0158b6233c4e48}{Nome}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Nome da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_ada72061b12c2c259a97a400caf8e5370}{Email}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Email da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a528f685c0f6bbe1cc5ee9875a01cadf1}{Telefone}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Contacto telefónico da pessoa. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_af945271fd086290af0b0d686261788a2}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual a pessoa pertence. Usado para associar a pessoa ao condomínio correto na camada de dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Representa um inquilino no sistema. Herda os dados básicos da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa} e acrescenta o nome do proprietário e o identificador do condomínio ao qual pertence. 
+
+\label{doc-constructors}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a6411b87c1ec282b62b10447c9432a48d}\index{GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}!Inquilino@{Inquilino}}
+\index{Inquilino@{Inquilino}!GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}}
+\doxysubsubsection{\texorpdfstring{Inquilino()}{Inquilino()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a6411b87c1ec282b62b10447c9432a48d} 
+Gestao\+Condominios\+Lib.\+Models.\+Inquilino.\+Inquilino (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor por defeito com valores de exemplo. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_aa77a1377fb8c3ef37531b9965b942a46}\index{GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}!Inquilino@{Inquilino}}
+\index{Inquilino@{Inquilino}!GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}}
+\doxysubsubsection{\texorpdfstring{Inquilino()}{Inquilino()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_inquilino_aa77a1377fb8c3ef37531b9965b942a46} 
+Gestao\+Condominios\+Lib.\+Models.\+Inquilino.\+Inquilino (\begin{DoxyParamCaption}\item[{string}]{n}{, }\item[{string}]{e}{, }\item[{string}]{t}{, }\item[{string}]{nP}{, }\item[{string}]{cond\+Id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor que permite criar um inquilino com dados completos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Nome do inquilino.\\
+\hline
+{\em e} & Email do inquilino.\\
+\hline
+{\em t} & Telefone do inquilino.\\
+\hline
+{\em nP} & Nome do proprietário.\\
+\hline
+{\em cond\+Id} & Identificador do condomínio.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a924893b961e3368e78fe70b55eb5f1b5}\index{GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}!MostrarDados@{MostrarDados}}
+\index{MostrarDados@{MostrarDados}!GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}}
+\doxysubsubsection{\texorpdfstring{MostrarDados()}{MostrarDados()}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a924893b961e3368e78fe70b55eb5f1b5} 
+override bool Gestao\+Condominios\+Lib.\+Models.\+Inquilino.\+Mostrar\+Dados (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Implementação simples do método abstrato da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa}. 
+
+
+
+Implements \mbox{\hyperlink{interface_gestao_condominios_lib_1_1_models_1_1_i_pessoa_a5da12a0cea28ce60ecfdd81af6d76fdb}{Gestao\+Condominios\+Lib.\+Models.\+IPessoa}}.
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a96e47f9e82e2628afb350aa2b6725641}\index{GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}!CondId@{CondId}}
+\index{CondId@{CondId}!GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}}
+\doxysubsubsection{\texorpdfstring{CondId}{CondId}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_inquilino_a96e47f9e82e2628afb350aa2b6725641} 
+string Gestao\+Condominios\+Lib.\+Models.\+Inquilino.\+Cond\+Id\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Identificador do condomínio ao qual o inquilino pertence. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_inquilino_aa8ac092323de310c3a1cb846bf782e05}\index{GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}!NomeProprietario@{NomeProprietario}}
+\index{NomeProprietario@{NomeProprietario}!GestaoCondominiosLib.Models.Inquilino@{GestaoCondominiosLib.Models.Inquilino}}
+\doxysubsubsection{\texorpdfstring{NomeProprietario}{NomeProprietario}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_inquilino_aa8ac092323de310c3a1cb846bf782e05} 
+string Gestao\+Condominios\+Lib.\+Models.\+Inquilino.\+Nome\+Proprietario\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Nome do proprietário associado ao inquilino. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Gestao\+Condominios/\+Models/\mbox{\hyperlink{_inquilino_8cs}{Inquilino.\+cs}}\end{DoxyCompactItemize}

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestaoCondominiosLib", "GestaoCondominiosLib.csproj", "{35CFA393-4744-42FD-85DF-1F067B7672F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsaTudo", "..\UsaTudo\UsaTudo.csproj", "{9C75B1F2-FD48-4CD8-8D99-D7CDA0EE94FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Testes", "..\Testes\Testes.csproj", "{BAF0F68F-6650-42F3-8ABC-58B6890F40C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35CFA393-4744-42FD-85DF-1F067B7672F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35CFA393-4744-42FD-85DF-1F067B7672F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35CFA393-4744-42FD-85DF-1F067B7672F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35CFA393-4744-42FD-85DF-1F067B7672F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C75B1F2-FD48-4CD8-8D99-D7CDA0EE94FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C75B1F2-FD48-4CD8-8D99-D7CDA0EE94FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C75B1F2-FD48-4CD8-8D99-D7CDA0EE94FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C75B1F2-FD48-4CD8-8D99-D7CDA0EE94FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAF0F68F-6650-42F3-8ABC-58B6890F40C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAF0F68F-6650-42F3-8ABC-58B6890F40C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAF0F68F-6650-42F3-8ABC-58B6890F40C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAF0F68F-6650-42F3-8ABC-58B6890F40C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C69C90B-BBB9-4143-8C62-472DB7DF0EDA}
+	EndGlobalSection
+EndGlobal

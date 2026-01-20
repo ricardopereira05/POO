@@ -1,0 +1,137 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models.\+Documento Class Reference}
+\hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento}{}\label{class_gestao_condominios_lib_1_1_models_1_1_documento}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+
+
+Classe base para qualquer documento do condomínio. Guarda o nome, o tipo, a data de criação e o identificador do condomínio. Como é abstrata, as subclasses implementam o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_documento_aff1443583a57f54b36d9f2e790b3111c}{Mostrar\+Informacao\+Documento()}.  
+
+
+Inheritance diagram for Gestao\+Condominios\+Lib.\+Models.\+Documento\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_gestao_condominios_lib_1_1_models_1_1_documento}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_aff1443583a57f54b36d9f2e790b3111c}{Mostrar\+Informacao\+Documento}} ()
+\begin{DoxyCompactList}\small\item\em Método abstrato que cada documento concreto deve implementar. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_aaef4f217e184a64f20ec2141f6c4385a}{Documento}} ()
+\begin{DoxyCompactList}\small\item\em Construtor por defeito com valores de exemplo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_a30660b473377d270300f45ac423dce5b}{Documento}} (string n, string t, Date\+Time dC, string cond\+Id)
+\begin{DoxyCompactList}\small\item\em Construtor que permite criar um documento com dados específicos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Properties}
+\begin{DoxyCompactItemize}
+\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_a2dd3681f4e07a9cf81fe680a46442588}{Nome}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Nome do documento. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_a39ba08caee9be335b41715c18688f81e}{Tipo}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Tipo do documento. \end{DoxyCompactList}\item 
+Date\+Time \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_aa7a60e6a0fb52abc4ecf07d068fa193c}{Data\+Criacao}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Data de criação do documento. \end{DoxyCompactList}\item 
+string \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_ad7fa6d2e599fe664a7b73e858e1b1a24}{Cond\+Id}}\hspace{0.3cm}{\ttfamily  \mbox{[}get, set\mbox{]}}
+\begin{DoxyCompactList}\small\item\em Identificador do condomínio ao qual este documento pertence. Usado para associar o documento ao condomínio correto na camada de dados. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe base para qualquer documento do condomínio. Guarda o nome, o tipo, a data de criação e o identificador do condomínio. Como é abstrata, as subclasses implementam o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_documento_aff1443583a57f54b36d9f2e790b3111c}{Mostrar\+Informacao\+Documento()}. 
+
+\label{doc-constructors}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_aaef4f217e184a64f20ec2141f6c4385a}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}!Documento@{Documento}}
+\index{Documento@{Documento}!GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+\doxysubsubsection{\texorpdfstring{Documento()}{Documento()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_documento_aaef4f217e184a64f20ec2141f6c4385a} 
+Gestao\+Condominios\+Lib.\+Models.\+Documento.\+Documento (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor por defeito com valores de exemplo. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_a30660b473377d270300f45ac423dce5b}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}!Documento@{Documento}}
+\index{Documento@{Documento}!GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+\doxysubsubsection{\texorpdfstring{Documento()}{Documento()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_documento_a30660b473377d270300f45ac423dce5b} 
+Gestao\+Condominios\+Lib.\+Models.\+Documento.\+Documento (\begin{DoxyParamCaption}\item[{string}]{n}{, }\item[{string}]{t}{, }\item[{Date\+Time}]{dC}{, }\item[{string}]{cond\+Id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Construtor que permite criar um documento com dados específicos. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Nome do documento.\\
+\hline
+{\em t} & Tipo do documento.\\
+\hline
+{\em dC} & Data de criação.\\
+\hline
+{\em cond\+Id} & Identificador do condomínio ao qual o documento pertence.\\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_aff1443583a57f54b36d9f2e790b3111c}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}!MostrarInformacaoDocumento@{MostrarInformacaoDocumento}}
+\index{MostrarInformacaoDocumento@{MostrarInformacaoDocumento}!GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+\doxysubsubsection{\texorpdfstring{MostrarInformacaoDocumento()}{MostrarInformacaoDocumento()}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_documento_aff1443583a57f54b36d9f2e790b3111c} 
+string Gestao\+Condominios\+Lib.\+Models.\+Documento.\+Mostrar\+Informacao\+Documento (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}}
+
+
+
+Método abstrato que cada documento concreto deve implementar. 
+
+
+
+\label{doc-property-members}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_doc-property-members}
+\doxysubsection{Property Documentation}
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_ad7fa6d2e599fe664a7b73e858e1b1a24}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}!CondId@{CondId}}
+\index{CondId@{CondId}!GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+\doxysubsubsection{\texorpdfstring{CondId}{CondId}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_documento_ad7fa6d2e599fe664a7b73e858e1b1a24} 
+string Gestao\+Condominios\+Lib.\+Models.\+Documento.\+Cond\+Id\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Identificador do condomínio ao qual este documento pertence. Usado para associar o documento ao condomínio correto na camada de dados. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_aa7a60e6a0fb52abc4ecf07d068fa193c}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}!DataCriacao@{DataCriacao}}
+\index{DataCriacao@{DataCriacao}!GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+\doxysubsubsection{\texorpdfstring{DataCriacao}{DataCriacao}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_documento_aa7a60e6a0fb52abc4ecf07d068fa193c} 
+Date\+Time Gestao\+Condominios\+Lib.\+Models.\+Documento.\+Data\+Criacao\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Data de criação do documento. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_a2dd3681f4e07a9cf81fe680a46442588}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}!Nome@{Nome}}
+\index{Nome@{Nome}!GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+\doxysubsubsection{\texorpdfstring{Nome}{Nome}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_documento_a2dd3681f4e07a9cf81fe680a46442588} 
+string Gestao\+Condominios\+Lib.\+Models.\+Documento.\+Nome\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Nome do documento. 
+
+\Hypertarget{class_gestao_condominios_lib_1_1_models_1_1_documento_a39ba08caee9be335b41715c18688f81e}\index{GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}!Tipo@{Tipo}}
+\index{Tipo@{Tipo}!GestaoCondominiosLib.Models.Documento@{GestaoCondominiosLib.Models.Documento}}
+\doxysubsubsection{\texorpdfstring{Tipo}{Tipo}}
+{\footnotesize\ttfamily \label{class_gestao_condominios_lib_1_1_models_1_1_documento_a39ba08caee9be335b41715c18688f81e} 
+string Gestao\+Condominios\+Lib.\+Models.\+Documento.\+Tipo\hspace{0.3cm}{\ttfamily [get]}, {\ttfamily [set]}}
+
+
+
+Tipo do documento. 
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Gestao\+Condominios/\+Models/\mbox{\hyperlink{_documento_8cs}{Documento.\+cs}}\end{DoxyCompactItemize}

@@ -1,0 +1,29 @@
+\doxysection{Gestao\+Condominios\+Lib.\+Models Namespace Reference}
+\hypertarget{namespace_gestao_condominios_lib_1_1_models}{}\label{namespace_gestao_condominios_lib_1_1_models}\index{GestaoCondominiosLib.Models@{GestaoCondominiosLib.Models}}
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_condominio}{Condominio}}
+\begin{DoxyCompactList}\small\item\em Representa um condomínio, guardando apenas os dados essenciais\+: nome, cidade, morada e o identificador único (cond\+Id). Toda a gestão de listas (pessoas, despesas, documentos, etc.) é feita na camada de dados (\doxylink{namespace_gestao_condominios_lib_1_1_d_l}{DL}), seguindo o modelo NTier. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa}{Despesa}}
+\begin{DoxyCompactList}\small\item\em Classe base para qualquer tipo de despesa do condomínio. Guarda a descrição, o valor, a data e o identificador do condomínio. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_despesa_abcd0a271e6742077cd578ba0de88ed6b}{Mostrar\+Informacao\+Despesa()}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_despesa_agua}{Despesa\+Agua}}
+\begin{DoxyCompactList}\small\item\em Representa uma despesa de água. É uma implementação concreta da classe abstrata \doxylink{class_gestao_condominios_lib_1_1_models_1_1_despesa}{Despesa}. Inclui descrição, valor, data e o identificador do condomínio (cond\+Id). \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento}{Documento}}
+\begin{DoxyCompactList}\small\item\em Classe base para qualquer documento do condomínio. Guarda o nome, o tipo, a data de criação e o identificador do condomínio. Como é abstrata, as subclasses implementam o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_documento_aff1443583a57f54b36d9f2e790b3111c}{Mostrar\+Informacao\+Documento()}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_documento_p_d_f}{Documento\+PDF}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_gestao_condominios_lib_1_1_models_1_1_documento}{Documento} específico do tipo PDF. Herda da classe abstrata \doxylink{class_gestao_condominios_lib_1_1_models_1_1_documento}{Documento}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_inquilino}{Inquilino}}
+\begin{DoxyCompactList}\small\item\em Representa um inquilino no sistema. Herda os dados básicos da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa} e acrescenta o nome do proprietário e o identificador do condomínio ao qual pertence. \end{DoxyCompactList}\item 
+interface \mbox{\hyperlink{interface_gestao_condominios_lib_1_1_models_1_1_i_pessoa}{IPessoa}}
+\begin{DoxyCompactList}\small\item\em Interface simples que define o método obrigatório para mostrar os dados de uma pessoa. Qualquer classe que implemente esta interface fornece a sua própria versão do método. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pagamento}{Pagamento}}
+\begin{DoxyCompactList}\small\item\em Classe base para qualquer pagamento feito no condomínio. Guarda a fração, o valor pago, a data, o método utilizado e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pagamento_a6252d1f4c69b68f40ec6dc7ffb5a1341}{Pagamento\+Valido()}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa}}
+\begin{DoxyCompactList}\small\item\em Classe base para qualquer pessoa do sistema. Guarda nome, email, telefone e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa_a16e53607ce827e5b196fba2ecd97badf}{Mostrar\+Dados()}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_proprietario}{Proprietario}}
+\begin{DoxyCompactList}\small\item\em Representa um proprietário no sistema. Herda os dados básicos da classe \doxylink{class_gestao_condominios_lib_1_1_models_1_1_pessoa}{Pessoa} e acrescenta a fração que lhe pertence, bem como o identificador do condomínio ao qual está associado. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_quota}{Quota}}
+\begin{DoxyCompactList}\small\item\em Representa a quota mensal de uma fração. Guarda o valor mensal, a fração associada e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_quota_aac0d4199753c642a18771c10768649f4}{Mostrar\+Informacao\+Quota()}. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_gestao_condominios_lib_1_1_models_1_1_reuniao}{Reuniao}}
+\begin{DoxyCompactList}\small\item\em Classe base para qualquer reunião do condomínio. Guarda a data, o local, os assuntos tratados e o identificador do condomínio ao qual pertence. Por ser abstrata, obriga as subclasses a implementar o método \doxylink{class_gestao_condominios_lib_1_1_models_1_1_reuniao_ad8fb8fd9e914c76e5e2d658d366d7382}{Mostrar\+Informacao\+Reuniao()}. \end{DoxyCompactList}\end{DoxyCompactItemize}
